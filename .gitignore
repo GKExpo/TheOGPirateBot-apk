@@ -1,0 +1,15 @@
+# Release binaries and checksums are hosted on GitHub Releases.
+*.apk
+*.aab
+*.apk.sha256
+SHA256SUMS.txt
+
+# Local tooling, signing material and credentials.
+local.properties
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+.DS_Store
+Thumbs.db

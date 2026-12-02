@@ -1,0 +1,31 @@
+name: Android app bug
+description: Report an installation or in-app problem.
+title: "[Android] "
+body:
+  - type: input
+    id: device
+    attributes:
+      label: Device model and Android version
+      placeholder: Samsung Galaxy A16 5G, Android 16
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: APK version
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual result
+      description: If you add a screenshot, remove any personal information first.
+    validations:
+      required: true
